@@ -1,0 +1,70 @@
+/* Styles pour la section des commentaires */
+#commentaires {
+    margin: 40px auto 0 auto;
+    width: 90%;
+    max-width: 600px;
+    padding: 20px;
+    background-color: #000; /* Fond noir */
+    color: white; /* Texte blanc */
+    border-radius: 15px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+
+#commentaires h2 {
+    margin-bottom: 10px;
+    color: white;
+    text-align: center;
+}
+
+#comment-form {
+    display: flex;
+    flex-direction: column;
+}
+
+#comment-input {
+    resize: none;
+    padding: 10px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    background-color: #222;
+    color: white;
+}
+
+#comment-form button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#comment-form button:hover {
+    background-color: #45a049;
+}
+
+#comments-list {
+    margin-top: 15px;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.comment {
+    background-color: #111;
+    border: 1px solid #444;
+    border-radius: 5px;
+    padding: 8px;
+    margin-bottom: 8px;
+    box-shadow: 0 1px 5px rgba(255, 255, 255, 0.05);
+}
+
+.comment p {
+    margin: 0;
+    color: #ccc;
+}

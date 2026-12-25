@@ -3,56 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
     <title>AYS POST APO</title>
-    <link rel="icon" href="icon/ayslogo.png">
+    <link rel="icon" href="assets/icons/ayslogo.png">
 </head>
-<style>
-@font-face {
-    font-family: 'Destruction Manual'; /* nom personnalisé que tu vas utiliser */
-    src: url('font/apofont.otf') format('opentype');
-    font-weight: normal;
-    font-style: normal;
-}
-
-body {
-    font-family: 'Destruction Manual', sans-serif;
-        font-size: 25px; /* ← augmente cette valeur selon ton besoin */
-}
-
-</style>
-<body>
+<body class="page-ays">
         <div class="background-effects">
     <div class="logo-animation" style="left: 10%; animation-delay: 0s;"></div>
     <div class="logo-animation" style="left: 40%; animation-delay: 3s;"></div>
     <div class="logo-animation" style="left: 70%; animation-delay: 6s;"></div>
     <div class="logo-animation" style="left: 90%; animation-delay: 9s;"></div>
 
-    <div class="background-effects">
-        </div>
-        <!-- Arrière-plan avec effets -->
     </div>
     <header>
-        <img src="icon/ayslogo.png" alt="Shifman Project" width="165" height="auto">
+        <img src="assets/icons/ayslogo.png" alt="Shifman Project" width="165">
         <a href="auth.html" id="logout-button" class="logout">
-            <img src="icon/logout.png" alt="SY HALF LIFE²" width="75" height="auto">
+            <img src="assets/icons/logout.png" alt="Déconnexion" width="75">
         </a>
     </header>
     <nav>
         <a href="index.html">
-            <img src="icon/aceuil.png" alt="Accueil">
+            <img src="assets/icons/accueil.png" alt="Accueil">
         </a>
         <a href="syhl2.html" class="halflife2">
-            <img src="icon/SYHALFLIFE.png" alt="SY HALF LIFE²">
+            <img src="assets/icons/syhl2.png" alt="SY HALF LIFE²">
         </a>
         <a href="ayspostapo.html" class="abandon">
-            <img src="icon/ayslogoselected.png" alt="AYS POST APO">
+            <img src="assets/icons/ayslogo-selected.png" alt="AYS POST APO">
         </a>
-                <a href="syhl2v1.html" class="halflife2">
-            <img src="syv1/syv1logo.png" alt="SY HALF LIFE V1">
+        <a href="syhl2v1.html" class="halflife2">
+            <img src="assets/icons/syv1logo.png" alt="SY HALF LIFE V1">
         </a>
         <a href="aboutme.html">
-            <img src="icon/aboutme.png" alt="À PROPOS DE MOI">
+            <img src="assets/icons/aboutme.png" alt="À PROPOS DE MOI">
         </a>
     </nav>
     <section id="accueil" class="fade-in">
@@ -62,50 +45,50 @@ body {
 
         À Pripyat, les troupes armées, équipées de M4A1, d'une tourelle M2 Browning, d'un mortier Ordnance et d'un canon anti-char non fonctionnel, tentent une dernière défense sur un pont. Malgré leur résistance initiale, la situation se détériore à mesure que les infectés affluent. À court de munitions, les troupes se préparent à se retirer, mais l'apparition d'un infecté mutant, surnommé Panzer, les pousse à fuir en laissant leur équipement et le pont aux mains des infectés pour rejoindre la campagne.</p>
     </section>
-    
+
 <section id="presentation" class="fade-in">
     <h2>Présentation du projet</h2>
     <h3>Voici quelques images du gameplay du serveur.</h3>
 
     <!-- Première image avec description et titre -->
     <div class="image-description image-left">
-        <img src="ays/image1.jpg" alt="Image 1">
+        <img src="assets/images/ays/image1.jpg" alt="Menu principal du jeu refait">
         <div class="description">
             <h4>Menu principal du jeu refait</h4>
             <p>Sur cette image, vous pouvez voir le menu de Garry's Mod qui a été retravaillé pour le projet. Pour réaliser cela, j'ai dû modifier le logo du jeu, les images d'arrière-plan, ainsi que le logo du mode de jeu en bas à droite.</p>
         </div>
     </div>
-    
+
     <!-- Deuxième image avec description et titre -->
     <div class="image-description image-right">
-        <img src="ays/image2.jpg" alt="Image 2">
+        <img src="assets/images/ays/image2.jpg" alt="L'inventaire des survivants">
         <div class="description">
             <h4>L'inventaire des survivants</h4>
             <p>Sur cette image, vous pouvez voir l'inventaire des survivants. Ils en auront besoin pour stocker des objets et vérifier leur état de santé, etc.</p>
         </div>
     </div>
-    
+
     <!-- Troisième image avec description et titre -->
     <div class="image-description image-left">
-        <img src="ays/image3.jpg" alt="Image 3">
+        <img src="assets/images/ays/image3.jpg" alt="Un simple bureau...">
         <div class="description">
             <h4>Un simple bureau...</h4>
             <p>Je ne travaille pas seul sur ce projet, mon ami mappeur m'aide avec les logos et la carte, car oui, nous créons une carte personnalisée.</p>
         </div>
     </div>
-    
+
     <!-- Quatrième image avec description et titre -->
     <div class="image-description image-right">
-        <img src="ays/image4.jpg" alt="Image 4">
+        <img src="assets/images/ays/image4.jpg" alt="Le menu du serveur">
         <div class="description">
             <h4>Le menu du serveur</h4>
             <p>Probablement l'élément le plus complexe, avec l'inventaire. Jusqu'ici, recréer les interfaces utilisateur a été très difficile.</p>
         </div>
     </div>
-    
+
     <!-- Cinquième image avec description et titre -->
     <div class="image-description image-left">
-        <img src="ays/image5.jpg" alt="Image 5">
+        <img src="assets/images/ays/image5.jpg" alt="Une carte...">
         <div class="description">
             <h4>Une carte...</h4>
             <p>Pour les survivants qui veulent explorer, ils peuvent acheter ou trouver une carte quelque part. Je pense que cela leur sera très utile.</p>
@@ -113,74 +96,10 @@ body {
     </div>
 </section>
 
-    
     <footer class="fade-in">
         <p>&copy; AYS</p>
     </footer>
 
-    <!-- Script JavaScript pour gérer le clic sur les flèches -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const toggleButtons = document.querySelectorAll('.toggle-button');
-
-            toggleButtons.forEach(button => {
-                button.addEventListener('click', function() {
-                    const descId = this.getAttribute('aria-controls');
-                    const description = document.getElementById(descId);
-                    const isExpanded = this.getAttribute('aria-expanded') === 'true';
-
-                    // Toggle la classe 'show' pour afficher/masquer la description
-                    description.classList.toggle('show');
-
-                    // Met à jour l'attribut aria-expanded pour l'accessibilité
-                    this.setAttribute('aria-expanded', !isExpanded);
-
-                    // Change l'icône de la flèche
-                    this.textContent = isExpanded ? '➤' : '➣';
-                });
-            });
-
-            // Ajouter un événement pour quand la page est chargée
-            window.addEventListener('load', function() {
-                const fadeInElements = document.querySelectorAll('.fade-in');
-                
-                fadeInElements.forEach(element => {
-                    element.classList.add('show'); // Ajoute la classe show pour déclencher l'animation
-                });
-            });
-        });
-
-
-document.addEventListener('DOMContentLoaded', function() {
-    // Sélectionne uniquement l'image dans le <header>
-    const headerImage = document.querySelector('header img');
-
-    // Applique l'animation "fall-in" quand la page se charge
-    headerImage.classList.add('fall-in');
-
-    // Sélectionne tous les liens du menu
-    const navLinks = document.querySelectorAll('nav a');
-
-    // Pour chaque lien, on ajoute un écouteur de clic
-    navLinks.forEach(link => {
-        link.addEventListener('click', function(event) {
-            // Empêche le comportement par défaut du lien (navigation immédiate)
-            event.preventDefault();
-
-            // Applique l'animation "slide-up" à l'image du header
-            headerImage.classList.remove('fall-in');  // Retire l'animation d'entrée
-            headerImage.classList.add('slide-up');    // Applique l'animation de sortie
-
-            // Attend que l'animation soit terminée avant de charger la nouvelle page
-            setTimeout(() => {
-                window.location.href = this.href;
-            }, 800); // Correspond à la durée de l'animation
-        });
-    });
-});
-
-
-
-    </script>
+    <script src="js/main.js"></script>
 </body>
 </html>

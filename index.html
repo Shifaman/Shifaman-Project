@@ -4,26 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SHIFMAN PROJECT</title>
-    <link rel="icon" href="icon/shifamanproject.png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/icons/shifamanproject.png">
+    <link rel="stylesheet" href="css/style.css">
 
-    <!-- Font personnalisée -->
-    <style>
-        @font-face {
-            font-family: 'Designer';
-            src: url('font/Designer.otf') format('opentype');
-            font-weight: normal;
-            font-style: normal;
-        }
-
-        body {
-            font-family: 'Designer', sans-serif;
-            font-size: 15px;
-        }
-    </style>
 </head>
 
-<body>
+<body class="page-shifaman">
     <!-- Effets d'arrière-plan -->
     <div class="background-effects">
         <div class="logo-animation" style="left: 10%; animation-delay: 0s;"></div>
@@ -34,19 +20,19 @@
 
     <!-- En-tête -->
     <header>
-        <img src="icon/shifamanproject.png" alt="Shifman Project" width="165" class="fade-in">
+        <img src="assets/icons/shifamanproject.png" alt="Shifman Project" width="165" class="fade-in">
         <a href="auth.html" id="logout-button" class="logout">
-            <img src="icon/logout.png" alt="Déconnexion" width="75">
+            <img src="assets/icons/logout.png" alt="Déconnexion" width="75">
         </a>
     </header>
 
     <!-- Navigation -->
     <nav>
-        <a href="index.html"><img src="icon/aceuilselected.png" alt="Accueil"></a>
-        <a href="syhl2.html" class="halflife2"><img src="icon/SYHALFLIFE.png" alt="SY HALF LIFE²"></a>
-        <a href="ayspostapo.html" class="abandon"><img src="icon/ayslogo.png" alt="AYS POST APO"></a>
-        <a href="syhl2v1.html" class="halflife2"><img src="syv1/syv1logo.png" alt="SY HALF LIFE V1"></a>
-        <a href="aboutme.html"><img src="icon/aboutme.png" alt="À PROPOS DE MOI"></a>
+        <a href="index.html"><img src="assets/icons/accueil-selected.png" alt="Accueil"></a>
+        <a href="syhl2.html" class="halflife2"><img src="assets/icons/syhl2.png" alt="SY HALF LIFE²"></a>
+        <a href="ayspostapo.html" class="abandon"><img src="assets/icons/ayslogo.png" alt="AYS POST APO"></a>
+        <a href="syhl2v1.html" class="halflife2"><img src="assets/icons/syv1logo.png" alt="SY HALF LIFE V1"></a>
+        <a href="aboutme.html"><img src="assets/icons/aboutme.png" alt="À PROPOS DE MOI"></a>
     </nav>
 
     <!-- Accueil -->
@@ -64,7 +50,7 @@
         <h3>Voici quelques images des serveurs.</h3>
 
         <div class="image-description image-left fade-in">
-            <img src="sy/image2.jpg" alt="SY HALF LIFE 2 RP">
+            <img src="assets/images/sy/image2.jpg" alt="SY HALF LIFE 2 RP">
             <div class="description">
                 <h4>SY HALF LIFE 2 RP</h4>
                 <p>
@@ -75,7 +61,7 @@
         </div>
 
         <div class="image-description image-right fade-in">
-            <img src="ays/image4.jpg" alt="AYS POST APO RP">
+            <img src="assets/images/ays/image4.jpg" alt="AYS POST APO RP">
             <div class="description">
                 <h4>AYS POST APO RP</h4>
                 <p>
@@ -91,37 +77,6 @@
         <p>&copy; AYS/SY</p>
     </footer>
 
-    <!-- Scripts -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Animation fade-in pour les éléments à l'apparition
-            document.querySelectorAll('.fade-in').forEach(el => el.classList.add('show'));
-
-            // Animation "fall-in" du logo
-            const headerImg = document.querySelector('header img');
-            headerImg.classList.add('fall-in');
-
-            // Animation à la navigation
-            document.querySelectorAll('nav a').forEach(link => {
-                link.addEventListener('click', (e) => {
-                    e.preventDefault();
-                    headerImg.classList.remove('fall-in');
-                    headerImg.classList.add('slide-up');
-                    setTimeout(() => window.location.href = link.href, 800);
-                });
-            });
-
-            // Gestion des boutons "toggle" (si utilisés ailleurs)
-            document.querySelectorAll('.toggle-button').forEach(button => {
-                button.addEventListener('click', function () {
-                    const target = document.getElementById(this.getAttribute('aria-controls'));
-                    const expanded = this.getAttribute('aria-expanded') === 'true';
-                    target.classList.toggle('show');
-                    this.setAttribute('aria-expanded', !expanded);
-                    this.textContent = expanded ? '➤' : '➣';
-                });
-            });
-        });
-    </script>
+    <script src="js/main.js"></script>
 </body>
 </html>

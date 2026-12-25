@@ -5,131 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Authentification</title>
 
-    <!-- Déclaration de la police personnalisée -->
-    <style>
-        @font-face {
-            font-family: 'Designer';
-            src: url('font/Designer.otf') format('opentype');
-            font-weight: normal;
-            font-style: normal;
-        }
-
-        /* Style global de la page */
-        body {
-            font-family: 'Designer', sans-serif;
-            font-size: 15px;
-            background-color: #1a1a2e;
-            color: #eaeaea;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-        }
-
-        /* Conteneur principal du formulaire de connexion */
-        .login-container {
-            background-color: #16213e;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
-            width: 350px;
-            text-align: center;
-        }
-
-        /* Titre du formulaire */
-        .login-container h2 {
-            font-size: 24px;
-            margin-bottom: 20px;
-            color: #eaeaea;
-        }
-
-        /* Logo */
-        .login-container img {
-            width: 100px;
-            margin-bottom: 20px;
-        }
-
-        /* Étiquettes de champs */
-        .login-container label {
-            display: block;
-            font-size: 14px;
-            color: #b2becd;
-            margin-bottom: 5px;
-            text-align: left;
-        }
-
-        /* Champs de texte */
-        .login-container input[type="text"],
-        .login-container input[type="password"] {
-            width: 100%;
-            padding: 10px;
-            margin-bottom: 15px;
-            border: 1px solid #b2becd;
-            border-radius: 6px;
-            background-color: #0f3460;
-            color: #eaeaea;
-        }
-
-        /* Conteneur du champ mot de passe avec bouton d'affichage */
-        .password-container {
-            position: relative;
-        }
-
-        /* Bouton pour afficher/masquer le mot de passe */
-        .password-container button {
-            position: absolute;
-            right: 10px;
-            top: 50%;
-            transform: translateY(-50%);
-            background: none;
-            border: none;
-            color: #b2becd;
-            cursor: pointer;
-            font-size: 18px;
-        }
-
-        /* Bouton de connexion */
-        .login-container button[type="submit"] {
-            width: 100%;
-            padding: 12px;
-            background-color: #0fbcf9;
-            color: #fff;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 16px;
-            transition: background-color 0.3s ease;
-        }
-
-        /* Effet hover sur le bouton de connexion */
-        .login-container button[type="submit"]:hover {
-            background-color: #0984e3;
-        }
-
-        /* Message d'erreur */
-        #error-message {
-            color: #d63031;
-            margin-top: 10px;
-            font-size: 14px;
-            display: none;
-        }
-
-        /* Animation de disparition */
-        @keyframes fadeOut {
-            from { opacity: 1; }
-            to { opacity: 0; }
-        }
-
-        .fade-out {
-            animation: fadeOut 1s forwards;
-        }
-    </style>
+    <link rel="stylesheet" href="css/auth.css">
 </head>
 <body>
     <!-- Formulaire de connexion -->
     <div class="login-container">
-        <img src="icon/shifamanproject.png" alt="Logo">
+        <img src="assets/icons/shifamanproject.png" alt="Logo">
         <h2>Connexion</h2>
         <form id="loginForm">
             <label for="username">Nom d'utilisateur :</label>
@@ -146,39 +27,6 @@
         </form>
     </div>
 
-    <!-- Script de gestion du formulaire -->
-    <script>
-        // Récupération des éléments
-        const loginForm = document.getElementById('loginForm');
-        const togglePassword = document.getElementById('togglePassword');
-        const errorMessage = document.getElementById('error-message');
-        const usernameInput = document.getElementById('username');
-        const passwordInput = document.getElementById('password');
-
-        // Gestion de la soumission du formulaire
-        loginForm.addEventListener('submit', function(event) {
-            event.preventDefault(); // Empêche le rechargement de la page
-
-            const username = usernameInput.value;
-            const password = passwordInput.value;
-
-            // Vérification simple des identifiants
-            if (username === "MyfouPrime" && password === "MDPS") {
-                document.querySelector('.login-container').classList.add('fade-out');
-                setTimeout(() => {
-                    window.location.href = "index.html"; // Redirection après animation
-                }, 1000);
-            } else {
-                errorMessage.style.display = 'block'; // Affiche l'erreur si échec
-            }
-        });
-
-        // Affiche/masque le mot de passe
-        togglePassword.addEventListener('click', function() {
-            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
-            passwordInput.setAttribute('type', type);
-            this.textContent = type === 'password' ? '' : '🔒';
-        });
-    </script>
+    <script src="js/auth.js"></script>
 </body>
 </html>

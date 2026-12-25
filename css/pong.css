@@ -1,0 +1,36 @@
+body {
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+}
+canvas {
+    border: 2px solid #fff;
+    background-color: #333;
+    display: none; /* Caché initialement */
+}
+#scoreboard {
+    position: absolute;
+    top: 20px;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    display: none; /* Caché initialement */
+}
+#play-button {
+    padding: 15px 30px;
+    font-size: 24px;
+    color: #fff;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+#play-button:hover {
+    background-color: #45a049;
+}

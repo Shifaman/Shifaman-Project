@@ -1,3 +1,19 @@
+/* POLICES */
+@font-face {
+    font-family: 'Designer';
+    src: url('../assets/fonts/designer.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'Destruction Manual';
+    src: url('../assets/fonts/destruction-manual.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Nagonia';
+    src: url('../assets/fonts/nagonia.ttf') format('truetype');
+}
+
 /* Effets d'arrière-plan */
 .background-effects {
     position: fixed;
@@ -16,7 +32,7 @@
     position: absolute;
     width: 150px; /* Taille augmentée */
     height: 150px; /* Taille augmentée */
-    background-image: url('icon/shifamanproject.png');
+    background-image: url('../assets/icons/shifamanproject.png');
     background-size: contain;
     background-repeat: no-repeat;
     animation: logo-scroll 12s linear infinite;
@@ -41,7 +57,7 @@
     position: absolute;
     width: 250px;
     height: 250px;
-    background-image: url('icon/shifamanproject.png');
+    background-image: url('../assets/icons/shifamanproject.png');
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 0.15;
@@ -60,8 +76,6 @@
     animation: logo-scroll 12s linear infinite;
     animation-delay: 4s;
 }
-
-
 
 /* PALETTE GÉNÉRALE */
 :root {
@@ -185,6 +199,7 @@ h2, h3 {
 
 .image-description .description,
 .image-description iframe,
+.image-description video,
 .image-description img {
     flex: 1 1 50%;
     max-width: 50%;
@@ -195,7 +210,6 @@ h2, h3 {
     overflow-wrap: break-word;
     word-break: break-word;
 }
-
 
 .image-description img {
     max-width: 45%;
@@ -221,7 +235,6 @@ h2, h3 {
 .image-description.image-right {
     flex-direction: row-reverse;
 }
-
 
 .description {
     max-width: 50%;
@@ -270,4 +283,47 @@ footer {
         max-width: 100%;
         text-align: justify;
     }
+}
+
+/* POLICE PROPRE À CHAQUE PAGE */
+.page-shifaman {
+    font-family: 'Designer', sans-serif;
+    font-size: 15px;
+}
+
+.page-ays {
+    font-family: 'Destruction Manual', sans-serif;
+    font-size: 25px;
+}
+
+.page-sy {
+    font-family: 'Nagonia', sans-serif;
+}
+
+/* ANIMATIONS (classes ajoutées par js/main.js) */
+.fade-in.show {
+    animation: fade-in 0.8s ease both;
+}
+
+header img.fall-in {
+    animation: fall-in 0.8s ease;
+}
+
+header img.slide-up {
+    animation: slide-up 0.8s ease forwards;
+}
+
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fall-in {
+    from { transform: translateY(-150%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slide-up {
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(-150%); opacity: 0; }
 }
